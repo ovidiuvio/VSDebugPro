@@ -256,7 +256,7 @@
       <Version>1.10.8</Version>
     </PackageReference>
     <PackageReference Include="YamlDotNet">
-      <Version>15.1.6</Version>
+      <Version>18.1.2</Version>
     </PackageReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
